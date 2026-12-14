@@ -14,6 +14,19 @@ DOMAIN-SUFFIX,skywooo.co.jp
 DOMAIN-SUFFIX,jpoffice.dns.navy
 IP-CIDR,133.242.132.161/32,no-resolve  #sakura
 IP-CIDR,43.224.35.99/32,no-resolve     #vultru
+IP-CIDR,191.222.217.59/32,no-resolve   #dmit-relay 香港
+IP-CIDR,45.77.26.51/32,no-resolve      #vultr-reality
+IP-CIDR,133.242.158.191/32,no-resolve  #sakura-reality
+IP-CIDR,160.16.212.9/32,no-resolve     #sakura-mail
+IP-CIDR,161.33.203.126/32,no-resolve   #oracle 记事录
+IP-CIDR,115.191.17.104/32,no-resolve   #volc 火山北京
+DOMAIN,llmapi.ptec.ai
+DOMAIN,sub2api.ptec116.com
+DOMAIN,minutes.ptec.ai
+DOMAIN,minutes.ptec116.com
+DOMAIN,tsuki-notes.dynv6.net
+DOMAIN,hoshi-memo.dynv6.net
+DOMAIN,freemail.server-on.net
 IP-CIDR,219.104.23.63/32,no-resolve    #home nuro
 IP-CIDR,153.176.175.113/32,no-resolve  #office ocn（12-08 换号，会变）
 DOMAIN-SUFFIX,tailscale.io
