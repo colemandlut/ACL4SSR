@@ -1,0 +1,13 @@
+# https://code.claude.com/docs/en/network-config
+DOMAIN-SUFFIX,anthropic.com
+DOMAIN-SUFFIX,claude.ai
+DOMAIN-SUFFIX,claude.com
+DOMAIN-SUFFIX,claudeusercontent.com
+DOMAIN-SUFFIX,claudemcpcontent.com
+# Shared browser sign-in checks
+DOMAIN-SUFFIX,hcaptcha.com
+DOMAIN,challenges.cloudflare.com
+# https://platform.claude.com/docs/en/api/ip-addresses (inbound)
+IP-CIDR,160.79.104.0/23,no-resolve
+IP-CIDR,153.61.224.0/22,no-resolve
+IP-CIDR6,2607:6bc0::/48,no-resolve
